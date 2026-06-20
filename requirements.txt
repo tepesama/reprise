@@ -1,0 +1,4 @@
+# 公開Spaceに入れるのは「窓口」の依存だけ。エンジン本体(reprise)とその依存
+# (pillow/numpy/opencv-headless/scipy/rembg/onnxruntime)は Dockerfile が private HFリポから取り込む。
+gradio[mcp]==6.19.0
+huggingface_hub>=0.25
